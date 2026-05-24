@@ -1,5 +1,5 @@
 # Data-Cleaning-and-Structural-Validation-Using-the-Titanic-Dataset
-# Data Cleaning & Validation
+
 
 This project focuses on cleaning and validating the Titanic dataset using Python. The dataset contains missing values, duplicate entries, inconsistent formats, and outliers.
 
